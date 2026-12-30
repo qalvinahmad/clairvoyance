@@ -1,3 +1,4 @@
+<p align="center"><img src="assets/icon.svg" width="96" height="96" alt="Clairvoyance icon"></p>
 <h1 align="center">Clairvoyance</h1>
 <p align="center">Work tools for a CCTV and network installation service.</p>
 
