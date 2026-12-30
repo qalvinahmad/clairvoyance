@@ -4,6 +4,16 @@
 
 > Working name. All people, addresses and prices are sample data, and payment is simulated.
 
+## Preview
+
+![clairvoyance cover](assets/cover.png)
+
+| | |
+|---|---|
+| ![Technician home screen with today's job](assets/previews/preview-1.png) | ![Floor plan with camera views and blind spots](assets/previews/preview-2.png) |
+| ![Camera heading, network and installation on a phone](assets/previews/preview-3.png) | ![Weekly schedule](assets/previews/preview-4.png) |
+| ![Order details](assets/previews/preview-5.png) | ![Home, diagnosis and quote on a phone](assets/previews/preview-6.png) |
+
 ## Features
 
 - Technician app: floor plan, viewing angles, blind spots and network
