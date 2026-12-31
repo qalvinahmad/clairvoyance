@@ -29,3 +29,5 @@ Expo, React Native, React, Vite, TypeScript.
 ## Source
 
 The code is in a private repository.
+
+[Watch the demo video](assets/demo.mp4)
