@@ -4,6 +4,8 @@
 
 > Working name. All people, addresses and prices are sample data, and payment is simulated.
 
+**[Live demo](https://clairvoyance-weld.vercel.app)**
+
 ## Preview
 
 ![clairvoyance cover](assets/cover.png)
